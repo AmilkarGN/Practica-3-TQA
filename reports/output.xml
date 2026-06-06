@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.11.9 on win32)" generated="2026-06-05T21:16:19.609678" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\TrabajosU\Practica_Selenium\robot_project\tests">
+<suite id="s1-s1" name="Test Ejercicio1 Login Correcto" source="C:\TrabajosU\Practica_Selenium\robot_project\tests\test_ejercicio1_login_correcto.robot">
+<test id="s1-s1-t1" name="Login Con Credenciales Validas" line="8">
+<kw name="Abrir Navegador Y Maximizar" owner="common_keywords" type="SETUP">
+<kw name="Set Screenshot Directory" owner="SeleniumLibrary">
+<arg>C:\\TrabajosU\\Practica_Selenium\\robot_project\\keywords/../screenshots</arg>
+<doc>Sets the directory for captured screenshots.</doc>
+<status status="PASS" start="2026-06-05T21:16:19.944202" elapsed="0.000000"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:19.944202" level="INFO">Opening browser 'Headless Chrome' to base url 'https://automationexercise.com'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-05T21:16:19.944202" elapsed="7.322642"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-05T21:16:27.266844" elapsed="0.025721"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:27.297785" level="INFO">Page title is 'Automation Exercise'.</msg>
+<arg>Automation Exercise</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2026-06-05T21:16:27.293580" elapsed="0.004205"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${LNK_LOGIN}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-05T21:16:27.297785" elapsed="0.008184"/>
+</kw>
+<status status="PASS" start="2026-06-05T21:16:19.942867" elapsed="7.363102"/>
+</kw>
+<kw name="Ir A La Pagina De Login" owner="common_keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:27.307970" level="INFO">Clicking element 'xpath=//a[contains(@href, '/login')]'.</msg>
+<arg>${LNK_LOGIN}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-05T21:16:27.306970" elapsed="0.992862"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${TXT_LOGIN_EMAIL}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-05T21:16:28.300342" elapsed="0.015041"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:28.325829" level="INFO">Current page contains text 'Login to your account'.</msg>
+<arg>Login to your account</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-06-05T21:16:28.315383" elapsed="0.010446"/>
+</kw>
+<status status="PASS" start="2026-06-05T21:16:27.306970" elapsed="1.018859"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:28.335341" level="INFO">Current page contains text 'Login to your account'.</msg>
+<arg>Login to your account</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-06-05T21:16:28.325829" elapsed="0.009512"/>
+</kw>
+<kw name="Ingresar Credenciales Y Entrar" owner="common_keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:28.336727" level="INFO">Typing text 'guamilkar@gmail.com' into text field 'xpath=//input[@data-qa='login-email']'.</msg>
+<arg>${TXT_LOGIN_EMAIL}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-05T21:16:28.336727" elapsed="0.182649"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:28.519376" level="INFO">Typing text '123456789' into text field 'xpath=//input[@data-qa='login-password']'.</msg>
+<arg>${TXT_LOGIN_PASS}</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-05T21:16:28.519376" elapsed="0.087637"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:28.608273" level="INFO">Clicking element 'xpath=//button[@data-qa='login-button']'.</msg>
+<arg>${BTN_LOGIN}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-05T21:16:28.607013" elapsed="5.179969"/>
+</kw>
+<arg>${VALID_EMAIL}</arg>
+<arg>${VALID_PASSWORD}</arg>
+<status status="PASS" start="2026-06-05T21:16:28.335341" elapsed="5.451641"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${LBL_LOGGED_IN}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-05T21:16:33.787979" elapsed="0.013263"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:33.819544" level="INFO">Element 'xpath=//a[contains(text(), 'Logged in as')]' is displayed.</msg>
+<arg>${LBL_LOGGED_IN}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-05T21:16:33.801242" elapsed="0.019309"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:33.912729" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="../screenshots/ejercicio1_login_correcto.png"&gt;&lt;img src="../screenshots/ejercicio1_login_correcto.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>ejercicio1_login_correcto.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-06-05T21:16:33.820551" elapsed="0.092178"/>
+</kw>
+<kw name="Cerrar Navegador" owner="common_keywords" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-05T21:16:33.913745" elapsed="2.326551"/>
+</kw>
+<status status="PASS" start="2026-06-05T21:16:33.913745" elapsed="2.326551"/>
+</kw>
+<doc>Automatizar el inicio de sesión con credenciales válidas y validar acceso.</doc>
+<status status="PASS" start="2026-06-05T21:16:19.942867" elapsed="16.297429"/>
+</test>
+<doc>Ejercicio 1 - Login Correcto</doc>
+<status status="PASS" start="2026-06-05T21:16:19.649396" elapsed="16.591908"/>
+</suite>
+<suite id="s1-s2" name="Test Ejercicio2 Login Incorrecto" source="C:\TrabajosU\Practica_Selenium\robot_project\tests\test_ejercicio2_login_incorrecto.robot">
+<test id="s1-s2-t1" name="Login Con Credenciales Invalidas" line="8">
+<kw name="Abrir Navegador Y Maximizar" owner="common_keywords" type="SETUP">
+<kw name="Set Screenshot Directory" owner="SeleniumLibrary">
+<arg>C:\\TrabajosU\\Practica_Selenium\\robot_project\\keywords/../screenshots</arg>
+<doc>Sets the directory for captured screenshots.</doc>
+<status status="PASS" start="2026-06-05T21:16:36.246826" elapsed="0.000000"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:36.246826" level="INFO">Opening browser 'Headless Chrome' to base url 'https://automationexercise.com'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-05T21:16:36.246826" elapsed="5.097508"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-05T21:16:41.345796" elapsed="0.027754"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:41.378680" level="INFO">Page title is 'Automation Exercise'.</msg>
+<arg>Automation Exercise</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2026-06-05T21:16:41.373550" elapsed="0.006637"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${LNK_LOGIN}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-05T21:16:41.380187" elapsed="0.013403"/>
+</kw>
+<status status="PASS" start="2026-06-05T21:16:36.245817" elapsed="5.147773"/>
+</kw>
+<kw name="Ir A La Pagina De Login" owner="common_keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:41.394587" level="INFO">Clicking element 'xpath=//a[contains(@href, '/login')]'.</msg>
+<arg>${LNK_LOGIN}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-05T21:16:41.394587" elapsed="0.575547"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${TXT_LOGIN_EMAIL}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-05T21:16:41.970134" elapsed="0.011325"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:41.993223" level="INFO">Current page contains text 'Login to your account'.</msg>
+<arg>Login to your account</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-06-05T21:16:41.981459" elapsed="0.011764"/>
+</kw>
+<status status="PASS" start="2026-06-05T21:16:41.394587" elapsed="0.599634"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:42.010384" level="INFO">Element 'xpath=//button[@data-qa='login-button']' is displayed.</msg>
+<arg>${BTN_LOGIN}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-05T21:16:41.994221" elapsed="0.016163"/>
+</kw>
+<kw name="Ingresar Credenciales Y Entrar" owner="common_keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:42.011713" level="INFO">Typing text 'usuario_invalido@test.com' into text field 'xpath=//input[@data-qa='login-email']'.</msg>
+<arg>${TXT_LOGIN_EMAIL}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-05T21:16:42.011713" elapsed="0.120580"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:42.132293" level="INFO">Typing text 'claveIncorrecta' into text field 'xpath=//input[@data-qa='login-password']'.</msg>
+<arg>${TXT_LOGIN_PASS}</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-05T21:16:42.132293" elapsed="0.248246"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:42.380539" level="INFO">Clicking element 'xpath=//button[@data-qa='login-button']'.</msg>
+<arg>${BTN_LOGIN}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-05T21:16:42.380539" elapsed="0.525925"/>
+</kw>
+<arg>${INVALID_EMAIL}</arg>
+<arg>${INVALID_PASSWORD}</arg>
+<status status="PASS" start="2026-06-05T21:16:42.011713" elapsed="0.896157"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${LBL_LOGIN_ERROR}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-05T21:16:42.907870" elapsed="0.013960"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:42.936212" level="INFO">Element 'xpath=//p[contains(text(), 'incorrect')]' is displayed.</msg>
+<arg>${LBL_LOGIN_ERROR}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-05T21:16:42.923186" elapsed="0.013026"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:42.948080" level="INFO">Current page contains text 'Your email or password is incorrect'.</msg>
+<arg>Your email or password is incorrect</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-06-05T21:16:42.937600" elapsed="0.010480"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:43.039298" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="../screenshots/ejercicio2_login_incorrecto.png"&gt;&lt;img src="../screenshots/ejercicio2_login_incorrecto.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>ejercicio2_login_incorrecto.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-06-05T21:16:42.948080" elapsed="0.091218"/>
+</kw>
+<kw name="Cerrar Navegador" owner="common_keywords" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-05T21:16:43.040297" elapsed="2.275392"/>
+</kw>
+<status status="PASS" start="2026-06-05T21:16:43.040297" elapsed="2.275392"/>
+</kw>
+<doc>Automatizar inicio de sesion invalido y validar mensaje de error.</doc>
+<status status="PASS" start="2026-06-05T21:16:36.245817" elapsed="9.069872"/>
+</test>
+<doc>Ejercicio 2 - Login Incorrecto</doc>
+<status status="PASS" start="2026-06-05T21:16:36.242315" elapsed="9.074376"/>
+</suite>
+<suite id="s1-s3" name="Test Ejercicio6 Suscripcion" source="C:\TrabajosU\Practica_Selenium\robot_project\tests\test_ejercicio6_suscripcion.robot">
+<test id="s1-s3-t1" name="Registrar Correo En Suscripcion" line="8">
+<kw name="Abrir Navegador Y Maximizar" owner="common_keywords" type="SETUP">
+<kw name="Set Screenshot Directory" owner="SeleniumLibrary">
+<arg>C:\\TrabajosU\\Practica_Selenium\\robot_project\\keywords/../screenshots</arg>
+<doc>Sets the directory for captured screenshots.</doc>
+<status status="PASS" start="2026-06-05T21:16:45.320533" elapsed="0.000000"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:45.320533" level="INFO">Opening browser 'Headless Chrome' to base url 'https://automationexercise.com'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-05T21:16:45.320533" elapsed="9.684894"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-05T21:16:55.005427" elapsed="0.034968"/>
+</kw>
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:55.048937" level="INFO">Page title is 'Automation Exercise'.</msg>
+<arg>Automation Exercise</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2026-06-05T21:16:55.040395" elapsed="0.008542"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${LNK_LOGIN}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-05T21:16:55.049938" elapsed="0.010493"/>
+</kw>
+<status status="PASS" start="2026-06-05T21:16:45.319021" elapsed="9.741410"/>
+</kw>
+<kw name="Realizar Scroll Hacia Abajo" owner="common_keywords">
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:55.060431" level="INFO">Executing JavaScript:
+window.scrollTo(0, document.body.scrollHeight)
+Without any arguments.</msg>
+<arg>window.scrollTo(0, document.body.scrollHeight)</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-06-05T21:16:55.060431" elapsed="0.007362"/>
+</kw>
+<status status="PASS" start="2026-06-05T21:16:55.060431" elapsed="0.007362"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${TXT_SUBSCRIBE_EMAIL}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-05T21:16:55.067793" elapsed="0.010635"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:55.095524" level="INFO">Element 'xpath=//input[@id='susbscribe_email']' is displayed.</msg>
+<arg>${TXT_SUBSCRIBE_EMAIL}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-05T21:16:55.078428" elapsed="0.017096"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:55.096031" level="INFO">Typing text 'suscripcion_test@test.com' into text field 'xpath=//input[@id='susbscribe_email']'.</msg>
+<arg>${TXT_SUBSCRIBE_EMAIL}</arg>
+<arg>${SUBSCRIPTION_EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-05T21:16:55.096031" elapsed="0.132177"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:55.228208" level="INFO">Clicking element 'xpath=//button[@id='subscribe']'.</msg>
+<arg>${BTN_SUBSCRIBE}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-05T21:16:55.228208" elapsed="0.138408"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${LBL_SUBSCRIBE_MSG}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2026-06-05T21:16:55.366616" elapsed="0.037307"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:55.415801" level="INFO">Element 'xpath=//div[contains(text(), 'You have been successfully subscribed!')]' is displayed.</msg>
+<arg>${LBL_SUBSCRIBE_MSG}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-05T21:16:55.404984" elapsed="0.010817"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:55.430407" level="INFO">Current page contains text 'You have been successfully subscribed!'.</msg>
+<arg>You have been successfully subscribed!</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-06-05T21:16:55.415801" elapsed="0.014606"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-06-05T21:16:55.497311" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="../screenshots/ejercicio6_suscripcion.png"&gt;&lt;img src="../screenshots/ejercicio6_suscripcion.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>ejercicio6_suscripcion.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-06-05T21:16:55.430407" elapsed="0.066904"/>
+</kw>
+<kw name="Cerrar Navegador" owner="common_keywords" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-05T21:16:55.498674" elapsed="2.299235"/>
+</kw>
+<status status="PASS" start="2026-06-05T21:16:55.497311" elapsed="2.300598"/>
+</kw>
+<doc>Registrar un correo electronico en la seccion de suscripcion y validar el mensaje de exito.</doc>
+<status status="PASS" start="2026-06-05T21:16:45.319021" elapsed="12.478888"/>
+</test>
+<doc>Ejercicio 6 - Suscripcion</doc>
+<status status="PASS" start="2026-06-05T21:16:45.316691" elapsed="12.482220"/>
+</suite>
+<status status="PASS" start="2026-06-05T21:16:19.611688" elapsed="38.187223"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="3" fail="0" skip="0">Tests</stat>
+<stat name="Test Ejercicio1 Login Correcto" id="s1-s1" pass="1" fail="0" skip="0">Tests.Test Ejercicio1 Login Correcto</stat>
+<stat name="Test Ejercicio2 Login Incorrecto" id="s1-s2" pass="1" fail="0" skip="0">Tests.Test Ejercicio2 Login Incorrecto</stat>
+<stat name="Test Ejercicio6 Suscripcion" id="s1-s3" pass="1" fail="0" skip="0">Tests.Test Ejercicio6 Suscripcion</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

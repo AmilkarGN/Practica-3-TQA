@@ -1,8 +1,8 @@
 *** Variables ***
 ${URL}                  https://automationexercise.com
 ${BROWSER}              Headless Chrome
-${VALID_EMAIL}          testuser12345@gmail.com
-${VALID_PASSWORD}       123456
+${VALID_EMAIL}          guamilkar@gmail.com
+${VALID_PASSWORD}       123456789
 ${INVALID_EMAIL}        usuario_invalido@test.com
 ${INVALID_PASSWORD}     claveIncorrecta
 ${SUBSCRIPTION_EMAIL}   suscripcion_test@test.com
